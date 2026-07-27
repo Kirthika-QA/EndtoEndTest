@@ -1,0 +1,15 @@
+[
+    {
+        "testCase": "Valid login",
+        "username": "admin",
+        "password": "admin123",
+        "expectedResult": "Login successful"
+    },
+    {
+        "testCase": "Invalid login",
+        "username": "Hello123",
+        "password": "admin",
+        "expectedResult": "Login unsuccessful"
+    }
+
+]
